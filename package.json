@@ -11,7 +11,7 @@
     "postinstall": "node scripts/copy-pyodide.mjs"
   },
   "dependencies": {
-    "next": "16.4.6",
+    "next": "16.5.0",
     "pyodide": "^314.0.8",
     "react": "19.3.1",
     "react-dom": "19.3.1"
